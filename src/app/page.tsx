@@ -1,4 +1,4 @@
-﻿const cards=[["Identity","A movement called by God to share the eternal gospel, rooted in Scripture and the Sabbath.","/beliefs"],["Belief","28 Fundamental Beliefs, from Creation to the Second Coming, taught with Bible verses.","/beliefs"],["Impact","Education, health, ADRA, youth, women and community service across the Union.","/departments"]];
+const cards=[["Identity","A movement called by God to share the eternal gospel, rooted in Scripture and the Sabbath.","/beliefs"],["Belief","28 Fundamental Beliefs, from Creation to the Second Coming, taught with Bible verses.","/beliefs"],["Impact","Education, health, ADRA, youth, women and community service across the Union.","/departments"]];
 const depts=["Sabbath School","Youth Ministries","Womens Ministries","Health Ministries","Education","Publishing","Stewardship","Family Ministries"];
 export default function Page(){return(<main>
 <section className="relative"><img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=2000&q=80" alt="Church worship" className="w-full object-cover" style={{height:620}}/>
