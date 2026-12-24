@@ -1,39 +1,42 @@
-import Hero from "./hero";import Countdown from "./countdown";import ContactForm from "./contact-form";import HomeExtra from "./home-extra";import {init,sql} from "@/lib/cms";export const dynamic="force-dynamic";export default async function Home(){let cmsHome:any={};try{await init();const rows=await sql()`SELECT value FROM content WHERE key='home'`;cmsHome=rows[0]?.value||{}}catch{}return <main className="bg-white text-[#041c30]">
-<Hero/><Countdown/><HomeExtra/>
-<section className="mx-auto grid max-w-[1500px] gap-10 px-6 py-16 lg:grid-cols-[1.2fr_.8fr_1fr]">
-<div><p className="font-extrabold tracking-widest text-[#0b6fae]">WELCOME HOME</p><h2 className="mt-3 text-5xl font-normal leading-tight text-[#06263f]">{cmsHome.welcomeTitle||<>A Church Family<br/>for Everyone</>}</h2>
-<p className="mt-5 text-lg leading-loose text-slate-600">{cmsHome.welcomeText||"We are a community of believers committed to following Jesus, studying the Bible, and serving our community. Whether you are exploring faith or looking for a church home, there is a place for you here."}</p>
-<a href="/churches" className="mt-7 inline-block rounded-full bg-[#0b4f7c] px-7 py-3.5 font-black text-white">Learn More About Us</a></div>
-<div className="rounded-3xl bg-[#f0f7fc] p-8"><h3 className="text-2xl font-black text-[#06263f]">Service Times</h3>
-{[["Sabbath School","Saturdays | 9:00 AM"],["Divine Worship","Saturdays | 11:00 AM"],["Prayer Meeting","Wednesdays | 6:00 PM"]].map(s=><div key={s[0]} className="mt-6 border-b border-sky-100 pb-5"><b className="text-lg text-[#0b4f7c]">{s[0]}</b><p className="mt-1 text-slate-600">{s[1]}</p></div>)}
-<a href="/churches" className="mt-7 inline-block font-black text-[#0b6fae]">Plan Your Visit</a></div>
-<img src={cmsHome.prayingImage||"/praying.jpg"} alt="Church family praying" className="h-full min-h-[380px] w-full rounded-3xl object-cover motion-img"/>
-</section>
-<section className="mx-auto max-w-[1500px] px-6 py-10"><div className="text-center"><p className="font-extrabold tracking-widest text-[#0b6fae]">GET CONNECTED</p><h2 className="mt-3 text-5xl font-normal text-[#06263f]">Our Ministries</h2><div className="mx-auto mt-4 h-1 w-24 rounded bg-[#0b6fae]"/></div>
-<div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{[["Children Ministries","Helping children know and love Jesus.","/bible-study.jpg"],["Youth Ministries","Empowering youth to live for Christ.","/choir.jpg"],["Womens Ministries","Encouraging women in faith and service.","/praying.jpg"],["Mens Ministries","Building strong, godly men.","/preaching.jpg"],["Family Ministries","Strengthening families in Christ.","/hero.jpg"],["Health Ministries","Promoting wholistic health and wellness.","/church.jpg"],["Music Ministry","Worship through music and praise.","/choir.jpg"],["Community Services","Serving our community with love.","/hero.jpg"]].map(m=><a key={m[0]} href="/departments" className="overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-sm"><img src={m[2]} alt={m[0]} className="h-48 w-full object-cover motion-img"/><div className="p-6"><b className="text-xl text-[#06263f]">{m[0]}</b><p className="mt-2 leading-relaxed text-slate-600">{m[1]}</p><p className="mt-4 font-black text-[#0b6fae]">Learn More</p></div></a>)}</div></section>
-<section className="mx-auto grid max-w-[1500px] gap-10 px-6 py-16 lg:grid-cols-2">
-<div><p className="font-extrabold tracking-widest text-[#0b6fae]">LATEST SERMONS</p><h2 className="mt-3 text-5xl font-normal text-[#06263f]">Be Inspired by Gods Word</h2>
-<div className="relative mt-8 overflow-hidden rounded-3xl"><img src="/preaching.jpg" alt="Pastor preaching" className="h-80 w-full object-cover motion-img"/><div className="absolute inset-0 flex items-center justify-center"><span className="flex h-20 w-20 items-center justify-center rounded-full bg-white/90 text-3xl text-[#0b4f7c]">Play</span></div></div>
-<b className="mt-6 block text-2xl text-[#06263f]">The Power of Prayer</b><p className="mt-2 text-slate-600">Pastor | Sabbath Sermon</p><a href="/resources" className="mt-5 inline-block rounded-full bg-[#0b4f7c] px-7 py-3.5 font-black text-white">View All Sermons</a></div>
-<div><p className="font-extrabold tracking-widest text-[#0b6fae]">UPCOMING EVENTS</p><h2 className="mt-3 text-5xl font-normal text-[#06263f]">Join Us</h2>
-{[["SAB","Sabbath Worship Service","Every Saturday | 9:00 AM"],["WED","Prayer Meeting","Every Wednesday | 6:00 PM"],["YTH","Youth Sabbath","Special youth-led worship"],["COM","Community Outreach","Serving our neighbours with love"]].map(e=><a key={e[1]} href="/events" className="mt-6 flex gap-5 rounded-3xl border border-sky-100 bg-[#f0f7fc] p-6"><span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#0b4f7c] font-black text-white">{e[0]}</span><span><b className="text-xl text-[#06263f]">{e[1]}</b><p className="mt-1 text-slate-600">{e[2]}</p></span></a>)}
-<a href="/events" className="mt-7 inline-block rounded-full bg-[#0b4f7c] px-7 py-3.5 font-black text-white">View All Events</a></div>
-</section><section className="bg-[#f0f7fc]"><div className="mx-auto max-w-[1500px] px-6 py-16"><div className="text-center"><p className="font-extrabold tracking-widest text-[#0b6fae]">FAITH IN ACTION</p><h2 className="mt-3 text-5xl font-normal text-[#06263f]">Serving God. Serving People.</h2></div>
-<div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{[["Bible Study","Grow deeper in Gods Word.","/bible-study.jpg","/beliefs"],["Prayer Ministry","We believe in the power of prayer.","/praying.jpg","/prayer"],["Community Outreach","Making a difference together.","/hero.jpg","/departments"],["Health and Wellness","Living life to the fullest.","/church.jpg","/departments"]].map(m=><a key={m[0]} href={m[3]} className="overflow-hidden rounded-3xl bg-white shadow-sm"><img src={m[2]} alt={m[0]} className="h-52 w-full object-cover motion-img"/><div className="p-6"><b className="text-xl text-[#06263f]">{m[0]}</b><p className="mt-2 text-slate-600">{m[1]}</p><p className="mt-4 font-black text-[#0b6fae]">Learn More</p></div></a>)}</div></div></section>
-<section className="relative overflow-hidden"><img src="/hero.jpg" alt="Church family" className="absolute inset-0 h-full w-full object-cover motion-img"/><div className="absolute inset-0 bg-[#041c30]/70"/>
-<div className="relative mx-auto max-w-[1500px] px-6 py-24 text-center text-white"><h2 className="text-6xl font-normal">There is a Place for You Here</h2>
-<p className="mx-auto mt-5 max-w-2xl text-xl leading-relaxed text-sky-50">No matter where you are in your journey, you are welcome here. Come as you are, and experience the love of Jesus.</p>
-<div className="mt-9 flex flex-wrap justify-center gap-4"><a href="/churches" className="rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">Plan Your Visit</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Request Prayer</a></div></div></section>
-<section className="bg-white px-6 py-14 text-center"><p className="serif mx-auto max-w-4xl text-3xl italic leading-relaxed text-[#06263f]">For where two or three gather in my name, there am I with them.</p><p className="mt-4 font-extrabold tracking-widest text-[#0b6fae]">MATTHEW 18:20</p></section>{/* ONEVOICE27 HOME */}
-<section className="relative bg-[#041c30] px-6 py-20 text-white"><div className="mx-auto max-w-[1300px]">
-<p className="font-extrabold tracking-[.3em] text-sky-300">FEATURED MISSION</p>
-<img src="/onevoice27-logo.png" alt="OneVoice27 Mission for All" className="mt-5 w-[min(90vw,520px)] rounded-2xl bg-white p-4"/>
-<h2 className="mt-6 max-w-3xl text-5xl font-normal leading-tight">All Things New: Hope Starts Here</h2>
-<p className="mt-5 max-w-3xl text-xl leading-relaxed text-sky-100">In September 2027, 2,000 years after Jesus baptism, Adventists in every nation will proclaim Christ together with one voice. ZEUC joins Impact Zimbabwe 2027 with ZEUC preaching sites planned in our territory.</p>
-<div className="mt-10 grid gap-5 md:grid-cols-3">
-<img src="/onevoice27-zim.jpg" alt="OneVoice27 launch Zimbabwe" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
-<img src="/impact-zim.jpg" alt="Impact Zimbabwe 2027" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
-<img src="/event-pathfinder.jpg" alt="Zimbabwe Pathfinders in mission" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
-</div>
-<div className="mt-8 flex flex-wrap gap-4"><a href="/events" className="rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">OneVoice27 and Events</a><a href="/blog" className="rounded-full border-2 border-white px-8 py-4 font-black">Latest News</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Join 40 Days of Prayer</a></div>
-</div></section><ContactForm newsletter/></main>}
+import Hero from "./hero";import Countdown from "./countdown";import HomeExtra from "./home-extra";
+const mins=[["Youth Ministries","/event-youth.jpg","Young people trained for mission and service."],["Pathfinders","/event-pathfinder.jpg","Character, skills and faith for the next generation."],["Women Ministries","/event-women.jpg","Nurture, empower and reach out."],["Camp Meeting","/event-camp.jpg","Revival, fellowship and renewal."]];
+export default function Home(){return <main className="overflow-hidden bg-[#f7fbfe] text-[#102a43]">
+<Hero/><Countdown/>
+<section className="mx-auto grid max-w-[1400px] items-center gap-14 px-6 py-24 lg:grid-cols-2 lg:py-32">
+<div><p className="flex items-center gap-4 font-black tracking-[.35em] text-[#0b6fae]"><span className="h-px w-14 bg-[#c9a227]"/>WELCOME TO ZEUC</p>
+<h2 className="serif mt-6 text-5xl leading-[1.05] text-[#06263f] lg:text-7xl">A Union Family<br/><em className="text-[#0b6fae]">for Everyone</em></h2>
+<p className="mt-7 max-w-xl text-xl leading-loose text-slate-600">Zimbabwe East Union Conference serves churches, schools and communities with one mission: growing in faith, living in hope, and sharing Gods love.</p>
+<div className="mt-9 flex flex-wrap gap-4"><a href="/churches" className="rounded-full bg-[#0b4f7c] px-8 py-4 font-black text-white shadow-xl shadow-sky-900/20 hover:-translate-y-1">Discover ZEUC</a><a href="/visit" className="rounded-full border-2 border-[#0b4f7c] px-8 py-4 font-black text-[#0b4f7c] hover:bg-[#0b4f7c] hover:text-white">Plan Your Visit</a></div>
+<div className="mt-12 grid grid-cols-3 divide-x divide-sky-100 border-y border-sky-100 py-6 text-center">{[["Sabbath","Worship"],["Mission","OneVoice27"],["Service","Community"]].map(x=><div key={x[0]}><b className="serif block text-2xl text-[#06263f]">{x[0]}</b><span className="text-xs font-black uppercase tracking-widest text-slate-500">{x[1]}</span></div>)}</div></div>
+<div className="relative"><img src="/praying.jpg" alt="Hands in prayer" className="h-[620px] w-full rounded-[3rem] object-cover shadow-2xl"/>
+<img src="/choir.jpg" alt="Choir worship" className="absolute -bottom-10 -left-6 hidden h-56 w-72 rounded-[2rem] border-8 border-white object-cover shadow-2xl md:block"/>
+<div className="absolute -right-3 top-8 rounded-3xl bg-[#041c30]/90 px-6 py-5 text-white shadow-2xl backdrop-blur"><b className="serif text-2xl">OneVoice27</b><p className="text-sm font-bold text-sky-300">Mission for All</p></div></div></section>
+
+<section className="bg-[#041c30] py-24 text-white lg:py-32"><div className="mx-auto max-w-[1400px] px-6">
+<div className="flex flex-wrap items-end justify-between gap-6"><div><p className="font-black tracking-[.35em] text-[#c9a227]">GET CONNECTED</p><h2 className="serif mt-4 text-5xl lg:text-6xl">Ministries in Motion</h2></div><a href="/departments" className="rounded-full border border-white/30 px-7 py-3 font-black hover:bg-white hover:text-[#041c30]">All Ministries</a></div>
+<div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">{mins.map((m,i)=><a key={m[0]} href="/departments" className={"group relative overflow-hidden rounded-[2rem] "+(i%2?"xl:translate-y-10":"")}>
+<img src={m[1]} alt={m[0]} className="h-[430px] w-full object-cover transition duration-700 group-hover:scale-110"/>
+<div className="absolute inset-0 bg-gradient-to-t from-[#041c30] via-[#041c30]/25 to-transparent"/><div className="absolute inset-x-0 bottom-0 p-7"><span className="text-[#c9a227]">0{i+1}</span><h3 className="serif mt-2 text-3xl">{m[0]}</h3><p className="mt-2 leading-relaxed text-sky-100">{m[2]}</p></div></a>)}</div></div></section>
+
+<section className="mx-auto grid max-w-[1400px] items-center gap-12 px-6 py-24 lg:grid-cols-[1.25fr_.75fr] lg:py-32">
+<a href="/resources" className="group relative overflow-hidden rounded-[3rem] shadow-2xl"><img src="/preaching.jpg" alt="Pastor preaching" className="h-[520px] w-full object-cover transition duration-700 group-hover:scale-105"/>
+<div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"/><span className="absolute left-1/2 top-1/2 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white/95 text-3xl text-[#0b4f7c] shadow-2xl">?</span>
+<div className="absolute bottom-0 p-8 text-white"><p className="font-black tracking-[.3em] text-sky-300">FEATURED SERMON</p><h3 className="serif mt-2 text-4xl">Be Inspired by Gods Word</h3></div></a>
+<div><p className="font-black tracking-[.35em] text-[#0b6fae]">FAITH IN ACTION</p><h2 className="serif mt-5 text-5xl leading-tight text-[#06263f]">Serving God.<br/>Serving People.</h2>
+<p className="mt-6 text-lg leading-loose text-slate-600">From Sabbath worship to community outreach, ZEUC churches are places of prayer, Bible study, youth training and compassionate service.</p>
+<div className="mt-8 space-y-4">{["Sabbath School 9:00 AM","Divine Worship 11:00 AM","Prayer Meeting Wednesday 6:00 PM"].map(x=><div key={x} className="flex items-center gap-4 rounded-2xl bg-white p-5 font-extrabold shadow-sm ring-1 ring-sky-100"><span className="h-3 w-3 rounded-full bg-[#c9a227]"/>{x}</div>)}</div></div></section>
+
+<section className="relative overflow-hidden"><img src="/onevoice27-zim.jpg" alt="OneVoice27 Zimbabwe" className="absolute inset-0 h-full w-full object-cover"/>
+<div className="absolute inset-0 bg-gradient-to-r from-[#041c30]/95 via-[#06263f]/80 to-transparent"/>
+<div className="relative mx-auto max-w-[1400px] px-6 py-28 text-white lg:py-36"><p className="font-black tracking-[.35em] text-[#c9a227]">FEATURED MISSION</p>
+<h2 className="serif mt-5 max-w-3xl text-5xl leading-tight lg:text-7xl">All Things New:<br/>Hope Starts Here</h2>
+<p className="mt-6 max-w-2xl text-xl leading-loose text-sky-100">In September 2027, Adventists in every nation will proclaim Christ together with one voice. ZEUC joins Impact Zimbabwe 2027 across our territory.</p>
+<a href="/events" className="mt-9 inline-block rounded-full bg-[#c9a227] px-9 py-4 font-black text-[#041c30] shadow-2xl hover:-translate-y-1">Join the Mission</a></div></section>
+
+<HomeExtra/>
+<section className="relative overflow-hidden bg-[#06263f] text-white"><img src="/bible-study.jpg" alt="Bible study" className="absolute inset-0 h-full w-full object-cover opacity-25"/>
+<div className="relative mx-auto max-w-4xl px-6 py-24 text-center"><p className="font-black tracking-[.35em] text-sky-300">WE ARE PRAYING FOR YOU</p>
+<h2 className="serif mt-5 text-5xl lg:text-6xl">There Is a Place for You Here</h2>
+<p className="mx-auto mt-6 max-w-2xl text-xl leading-loose text-sky-100">Come as you are. Send a prayer request, plan a visit, or connect with a ministry today.</p>
+<div className="mt-9 flex flex-wrap justify-center gap-4"><a href="/prayer" className="rounded-full bg-white px-9 py-4 font-black text-[#06263f]">Request Prayer</a><a href="/contact" className="rounded-full border-2 border-white px-9 py-4 font-black">Contact ZEUC</a></div></div></section>
+</main>}
