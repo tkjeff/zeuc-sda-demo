@@ -1,7 +1,7 @@
 import "./globals.css";
 const church="Seventh"+"-day Adventist Church";
 export const metadata={title:"Zimbabwe East Union Conference | "+church,description:"Growing in Faith. Living in Hope. Sharing Gods Love."};
-const links=[["Home","/"],["About Us","/churches"],["Our Beliefs","/beliefs"],["Ministries","/departments"],["Worship & Services","/events"],["Sermons","/resources"],["Events","/events"],["Contact","/contact"]];
+const links=[["Home","/"],["About Us","/churches"],["Our Beliefs","/beliefs"],["Ministries","/departments"],["Worship & Services","/events"],["Sermons","/resources"],["Events","/events"],["News","/blog"],["Dashboard","/login"],["Contact","/contact"]];
 export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>
 <header className="sticky top-0 z-50 bg-white text-[#06263f] shadow-sm"><div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-4 px-6 py-3">
 <a href="/" className="flex items-center gap-3"><img src="/logo.webp" alt="SDA logo" className="h-14 w-14 object-contain"/><span className="leading-tight"><b className="block text-lg text-[#0b4f7c]">{church}</b><small className="font-bold text-slate-500">Zimbabwe East Union Conference</small></span></a>
