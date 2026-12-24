@@ -25,3 +25,34 @@ input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px white inset;-webkit-text-
 .bg-white\/84{background-color:rgba(255,255,255,.96)!important}
 .bg-white\/92,.bg-white\/88{background-color:#ffffff!important}
 p{line-height:1.75}
+
+/* ===== WORLD CLASS DESIGN SYSTEM V3 ===== */
+body{background:#041c30!important}
+main{background:linear-gradient(180deg,#06263f,#041c30)!important;color:#eaf6ff!important}
+/* White cards stay WHITE with deep navy readable text */
+main .bg-white{background:#ffffff!important;color:#021c2e!important;border:1px solid #d7e6f0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-white\/92,main .bg-white\/88,main .bg-white\/95,main .bg-white\/84{background:#ffffff!important;color:#021c2e!important;border:1px solid #d7e6f0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-\[\#f2f8fc\]{background:#eaf3f9!important;color:#021c2e!important}
+main .bg-\[\#f2f8fc\]\/85{background:#eaf3f9!important;color:#021c2e!important}
+/* Text inside light cards: deep navy, high contrast */
+main .bg-white .text-\[\#06263f\],main .bg-white\/92 .text-\[\#06263f\],main .bg-white\/88 .text-\[\#06263f\],main .bg-\[\#f2f8fc\] .text-\[\#06263f\]{color:#021c2e!important}
+main .bg-white .text-slate-600,main .bg-white\/92 .text-slate-600,main .bg-white\/88 .text-slate-600,main .bg-\[\#f2f8fc\] .text-slate-600{color:#16324a!important}
+main .bg-white .text-\[\#0b6fae\],main .bg-white\/92 .text-\[\#0b6fae\],main .bg-\[\#f2f8fc\] .text-\[\#0b6fae\]{color:#04507f!important;font-weight:800}
+main .bg-white .text-\[\#0b4f7c\],main .bg-\[\#f2f8fc\] .text-\[\#0b4f7c\]{color:#032f4d!important}
+main .bg-white p,main .bg-white\/92 p,main .bg-\[\#f2f8fc\] p{color:#16324a}
+main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#021c2e!important}
+/* Text directly on dark background: light, high contrast */
+main .text-slate-600{color:#cfe6f5!important}
+main .text-\[\#0b6fae\]{color:#7dd3fc!important;font-weight:800}
+main .text-\[\#06263f\]{color:#ffffff!important}
+main .text-\[\#0b4f7c\]{color:#bae6fd!important}
+main h1,main h2{color:#ffffff}
+main .bg-white h1,main .bg-white h2{color:#021c2e!important}
+/* Login inputs: same light background, dark text, clear focus */
+main input,main textarea,main select{background:#f2f8fc!important;color:#021c2e!important;border:2px solid #cfe3f2}
+main input:focus,main textarea:focus{border-color:#0b6fae!important;background:#ffffff!important;outline:none}
+main input::placeholder{color:#4a6b84!important}
+/* Professional polish */
+main section{animation:fadeup .9s ease both}
+a,button{transition:all .25s ease}
+::selection{background:#0b6fae;color:white}
