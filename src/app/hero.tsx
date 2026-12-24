@@ -11,12 +11,12 @@ return <section className="relative overflow-hidden" style={{borderRadius:"0 0 5
 <div className="absolute inset-0 bg-gradient-to-r from-[#041c30]/97 via-[#06263f]/88 to-[#06263f]/15"/>
 <div className="absolute inset-0 bg-gradient-to-t from-[#041c30]/85 via-transparent to-transparent"/>
 <div className="relative mx-auto max-w-[1500px] px-6 py-28 lg:py-36"><div className="max-w-3xl">
-<p className="font-extrabold tracking-[.35em] text-sky-300">WELCOME TO SOUTHERTON</p>
-<h1 className="mt-4 text-6xl font-normal leading-[1.03] text-white sm:text-7xl lg:text-8xl">{safeTitle||<>ZEUC<br/>SDA Church</>}</h1>
+<p className="font-extrabold tracking-[.35em] text-sky-300">WELCOME TO ZEUC</p>
+<h1 className="mt-4 text-6xl font-normal leading-[1.03] text-white sm:text-7xl lg:text-8xl">{safeTitle||<>Zimbabwe East<br/>Union Conference</>}</h1>
 <p className="serif mt-6 text-3xl italic leading-snug text-sky-100">{safeSub||<>Growing in Faith. Living in Hope.<br/>Sharing Gods Love.</>}</p>
 <p key={i} className="mt-6 inline-block rounded-full bg-white/15 px-5 py-2.5 font-extrabold text-white backdrop-blur">{activeSlides[i].tag} | {activeSlides[i].line}</p>
 <div className="mt-9 flex flex-wrap gap-4">
-<a href="/churches" className="rounded-full bg-white px-9 py-4 font-black text-[#0b3a5c] shadow-xl hover:-translate-y-0.5">Join Us This Sabbath</a>
+<a href="/churches" className="rounded-full bg-white px-9 py-4 font-black text-[#0b3a5c] shadow-xl hover:-translate-y-0.5">Explore Our Mission</a>
 <a href="/resources" className="rounded-full border-2 border-white bg-[#0b3a5c] px-9 py-4 font-black text-white backdrop-blur hover:-translate-y-0.5">Watch Sermons</a>
 <a href="/events" className="rounded-full bg-sky-600 px-9 py-4 font-black text-white shadow-xl hover:-translate-y-0.5">OneVoice27</a></div>
 <div className="mt-12 flex gap-3">{activeSlides.map((s,k)=><button key={s.tag} aria-label={s.tag} onClick={()=>setI(k)} className="h-2 cursor-pointer rounded-full transition-all duration-500" style={{width:k===i?52:22,background:k===i?"#38bdf8":"rgba(255,255,255,.45)"}}/>)}</div>
