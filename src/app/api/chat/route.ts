@@ -1,0 +1,7 @@
+export async function POST(req:Request){const {message}=await req.json();
+const links="Home /, About /churches, Beliefs /beliefs, Ministries /departments, Sermons /resources, Events /events, News /blog, Prayer /prayer, Contact /contact, Admin Login /login";
+try{const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${process.env.GEMINI_API_KEY}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:`You are Adventist Assistant for Zimbabwe East Union Conference Seventh-day Adventist Church. Answer warmly, briefly, from general Adventist knowledge. Always end with the most relevant page link from: ${links}. If unsure, say so and link Contact. Question: ${message}`}]}]})});
+const d=await r.json();const t=d.candidates?.[0]?.content?.parts?.[0]?.text;if(t)return Response.json({reply:t})}catch{}
+const m=(message||"").toLowerCase();
+const reply=m.includes("pray")?"We can pray with you. Please share your request here: /prayer":m.includes("belief")||m.includes("sabbath")?"Learn our beliefs and Sabbath teaching here: /beliefs":m.includes("event")||m.includes("worship")?"See worship and upcoming events here: /events":m.includes("sermon")?"Watch and listen to sermons here: /resources":m.includes("ministr")?"Explore our ministries here: /departments":"I can help with beliefs, worship, ministries, events, sermons and prayer. Contact us here: /contact";
+return Response.json({reply})}

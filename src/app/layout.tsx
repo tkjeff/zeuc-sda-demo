@@ -1,4 +1,4 @@
-import "./globals.css";import Nav from "./nav";
+import "./globals.css";import Nav from "./nav";import Chatbot from "./chatbot";
 const church="Seventh"+"-day Adventist Church";
 export const metadata={title:"Zimbabwe East Union Conference | "+church,description:"Growing in Faith. Living in Hope. Sharing Gods Love."};
 const links=[["Home","/"],["About Us","/churches"],["Our Beliefs","/beliefs"],["Ministries","/departments"],["Worship & Services","/events"],["Sermons","/resources"],["Events","/events"],["News","/blog"],["Dashboard","/login"],["Contact","/contact"]];
@@ -6,7 +6,7 @@ export default function RootLayout({children}:{children:React.ReactNode}){return
 <header className="sticky top-0 z-50 bg-white text-[#06263f] shadow-sm"><div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-4 px-6 py-3">
 <a href="/" className="flex items-center gap-3"><img src="/logo.webp" alt="SDA logo" className="h-14 w-14 object-contain"/><span className="leading-tight"><b className="block text-lg text-[#0b4f7c]">{church}</b><small className="font-bold text-slate-500">Zimbabwe East Union Conference</small></span></a>
 <Nav/></div></header>
-{children}
+{children}<Chatbot/><Chatbot/>
 <footer className="bg-[#041c30] text-sky-100"><div className="mx-auto grid max-w-[1500px] gap-10 px-6 py-14 md:grid-cols-5">
 <div><div className="flex items-center gap-3"><img src="/logo.webp" alt="SDA logo" className="h-14 w-14 object-contain"/><b className="text-xl text-white">{church}</b></div><p className="mt-4 leading-relaxed">A global church, a local family, sharing the everlasting gospel.</p></div>
 <div><b className="text-white">Quick Links</b>{links.slice(0,6).map(l=><a key={l[0]} href={l[1]} className="mt-3 block hover:text-white">{l[0]}</a>)}</div>
