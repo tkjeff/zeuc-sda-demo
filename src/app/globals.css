@@ -5,3 +5,4 @@ input,textarea,select{background:white!important;color:black!important}
 .glass{background:white;border:1px solid #dbeafe;box-shadow:0 18px 45px rgba(11,79,124,.08)}
 @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .slowzoom{animation:slowzoom 9s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}
