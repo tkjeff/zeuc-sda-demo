@@ -1,9 +1,9 @@
 "use client";import {useEffect,useState} from "react";
 const slides=[
-{img:"/hero1.jpg",tag:"WORSHIP",line:"Lift your hands. Heaven is listening."},
+{img:"/hero1.jpg",tag:"PRAYER",line:"Holding hands in prayer, trusting God together."},
 {img:"/hero2.jpg",tag:"FAITH",line:"A house of prayer for all people."},
 {img:"/hero3.jpg",tag:"THE WORD",line:"Thy word is a lamp unto my feet."},
-{img:"/hero4.jpg",tag:"FAMILY",line:"Together in Christ, stronger in love."}];
+{img:"/hero4.jpg",tag:"MASTER GUIDES",line:"Pathfinders and Master Guides, trained for service."}];
 export default function Hero(){const [i,setI]=useState(0);
 useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),5200);return ()=>clearInterval(t)},[]);
 return <section className="relative overflow-hidden" style={{borderRadius:"0 0 56px 56px",margin:0}}>
