@@ -1,0 +1,23 @@
+"use client";import {useEffect,useState} from "react";
+const slides=[
+{img:"/hero1.jpg",tag:"WORSHIP",line:"Lift your hands. Heaven is listening."},
+{img:"/hero2.jpg",tag:"FAITH",line:"A house of prayer for all people."},
+{img:"/hero3.jpg",tag:"THE WORD",line:"Thy word is a lamp unto my feet."},
+{img:"/hero4.jpg",tag:"FAMILY",line:"Together in Christ, stronger in love."}];
+export default function Hero(){const [i,setI]=useState(0);
+useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),5200);return ()=>clearInterval(t)},[]);
+return <section className="relative overflow-hidden" style={{borderRadius:"0 0 56px 56px",margin:0}}>
+{slides.map((s,k)=><img key={s.img} src={s.img} alt={s.tag} className="absolute inset-0 h-full w-full object-cover transition-opacity duration-[1600ms]" style={{opacity:k===i?1:0,animation:k===i?"kenburns 7s ease-in-out both":"none"}}/>)}
+<div className="absolute inset-0 bg-gradient-to-r from-[#021c2e]/95 via-[#06263f]/78 to-[#06263f]/15"/>
+<div className="absolute inset-0 bg-gradient-to-t from-[#021c2e]/85 via-transparent to-transparent"/>
+<div className="relative mx-auto max-w-[1500px] px-6 py-28 lg:py-36"><div className="max-w-3xl">
+<p className="font-extrabold tracking-[.35em] text-sky-300">WELCOME TO THE</p>
+<h1 className="mt-4 text-6xl font-normal leading-[1.03] text-white sm:text-7xl lg:text-8xl">Seventh-day<br/>Adventist Church</h1>
+<p className="serif mt-6 text-3xl italic leading-snug text-sky-100">Growing in Faith. Living in Hope.<br/>Sharing Gods Love.</p>
+<p key={i} className="mt-6 inline-block rounded-full bg-white/15 px-5 py-2.5 font-extrabold text-white backdrop-blur">{slides[i].tag} | {slides[i].line}</p>
+<div className="mt-9 flex flex-wrap gap-4">
+<a href="/churches" className="rounded-full bg-white px-9 py-4 font-black text-[#032f4d] shadow-xl hover:-translate-y-0.5">Join Us This Sabbath</a>
+<a href="/resources" className="rounded-full border-2 border-white bg-[#0b4f7c]/80 px-9 py-4 font-black text-white backdrop-blur hover:-translate-y-0.5">Watch Sermons</a>
+<a href="/events" className="rounded-full bg-emerald-600 px-9 py-4 font-black text-white shadow-xl hover:-translate-y-0.5">OneVoice27</a></div>
+<div className="mt-12 flex gap-3">{slides.map((s,k)=><button key={s.tag} aria-label={s.tag} onClick={()=>setI(k)} className="h-2 cursor-pointer rounded-full transition-all duration-500" style={{width:k===i?52:22,background:k===i?"#38bdf8":"rgba(255,255,255,.45)"}}/>)}</div>
+</div></div></section>}

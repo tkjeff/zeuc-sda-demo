@@ -1,12 +1,5 @@
-export default function Home(){return <main className="bg-white text-[#102a43]">
-<section className="relative overflow-hidden"><img src="/church.jpg" alt="Adventist church" className="absolute inset-0 h-full w-full object-cover motion-img"/>
-<div className="absolute inset-0 bg-gradient-to-r from-[#041c30] via-[#06263f]/85 to-transparent"/>
-<div className="relative mx-auto max-w-[1500px] px-6 py-24 lg:py-32"><div className="max-w-2xl">
-<p className="font-extrabold tracking-widest text-[#0b6fae]">WELCOME TO THE</p>
-<h1 className="mt-3 text-6xl font-normal leading-[1.05] text-white sm:text-7xl">{"Seventh"+"-day"}<br/>Adventist Church</h1>
-<p className="serif mt-5 text-3xl italic text-sky-200">Growing in Faith. Living in Hope.<br/>Sharing Gods Love.</p>
-<div className="mt-9 flex flex-wrap gap-4"><a href="/churches" className="rounded-full bg-[#0b4f7c] px-8 py-4 font-black text-white">Join Us This Sabbath</a><a href="/resources" className="rounded-full border-2 border-[#0b4f7c] bg-white/80 px-8 py-4 font-black text-[#0b4f7c]">Watch Sermons</a></div>
-</div></div></section>
+import Hero from "./hero";export default function Home(){return <main className="bg-white text-[#102a43]">
+<Hero/>
 <section className="mx-auto grid max-w-[1500px] gap-10 px-6 py-16 lg:grid-cols-[1.2fr_.8fr_1fr]">
 <div><p className="font-extrabold tracking-widest text-[#0b6fae]">WELCOME HOME</p><h2 className="mt-3 text-5xl font-normal leading-tight text-[#06263f]">A Church Family<br/>for Everyone</h2>
 <p className="mt-5 text-lg leading-loose text-slate-600">We are a community of believers committed to following Jesus, studying the Bible, and serving our community. Whether you are exploring faith or looking for a church home, there is a place for you here.</p>
