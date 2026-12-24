@@ -56,3 +56,8 @@ main input::placeholder{color:#4a6b84!important}
 main section{animation:fadeup .9s ease both}
 a,button{transition:all .25s ease}
 ::selection{background:#0b6fae;color:white}
+
+/* Adventist Assistant green flicker */
+@keyframes botflicker{0%,100%{background:#059669;box-shadow:0 0 0 0 rgba(16,185,129,.85),0 18px 40px rgba(0,0,0,.35);transform:scale(1)}50%{background:#10b981;box-shadow:0 0 0 14px rgba(16,185,129,0),0 0 34px rgba(16,185,129,.95);transform:scale(1.045)}}
+.bot-flicker{animation:botflicker 1.15s ease-in-out infinite}
+.bot-flicker:hover{animation:none;background:#047857}
