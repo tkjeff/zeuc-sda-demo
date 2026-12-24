@@ -1,13 +1,13 @@
-﻿"use client";
+"use client";
 import { useState } from "react";
 export default function Page(){
 const [f,setF]=useState({name:"",phone:"",church:"",category:"Family",request:"",share:false});
 const [msg,setMsg]=useState("");
-const input="mt-2 block w-full rounded-2xl bg-white px-4 py-3.5 font-semibold text-slate-950 placeholder:text-slate-500 outline-none ring-amber-300 focus:ring-4 border border-slate-300";
+const input="mt-2 block w-full rounded-2xl bg-white px-4 py-3.5 font-semibold text-slate-950 placeholder:text-slate-500 outline-none ring-sky-200 focus:ring-4 border border-slate-300";
 const set=(k:string,v:any)=>setF({...f,[k]:v});
 const submit=async()=>{const r=await fetch("/api/prayer",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(f)});
 const d=await r.json(); setMsg(r.ok?"Thank you. Your prayer request has been received. Our prayer team will pray with you.":d.error)};
-return(<main className="mx-auto max-w-7xl px-5 py-16"><p className="font-extrabold tracking-widest text-amber-600">PRAYER REQUESTS</p>
+return(<main className="mx-auto max-w-7xl px-5 py-16"><p className="font-extrabold tracking-widest text-sky-700">PRAYER REQUESTS</p>
 <h1 className="mt-4 text-5xl font-black sm:text-7xl">We will pray with you.</h1>
 <p className="mt-5 max-w-3xl text-xl text-slate-600">Private by default. Shared only if you tick permission.</p>
 <section className="glass mt-10 max-w-3xl rounded-3xl p-7 sm:p-9">

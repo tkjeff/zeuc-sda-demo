@@ -1,25 +1,29 @@
 "use client";
 import {useEffect,useState} from "react";
 const slides=[["/hero.jpg","Worship at church"],["/praying.jpg","People praying"],["/bible-study.jpg","Bible study"],["/preaching.jpg","Pastor preaching"],["/choir.jpg","Church choir"]];
-const cards=[["Who We Are","A movement called by God to share the eternal gospel with every nation, tribe, language and people.","/churches"],["What We Believe","Scripture is our foundation, Jesus our Saviour, and the Sabbath our weekly reminder of Gods creative and redemptive power.","/beliefs"],["What We Do","Following Jesus example through churches, schools, health ministry and community service across Zimbabwe East.","/departments"]];
-const depts=["Sabbath School","Youth Ministries","Womens Ministries","Mens Ministries","Health Ministries","Education","Stewardship","Communication"];
-export default function Home(){const [i,setI]=useState(0);useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),4500);return()=>clearInterval(t)},[]);
+const actions=[["Find a Church","Sabbath services near you","/churches"],["Prayer Request","We will pray with you","/prayer"],["Bible Study","Discover Bible truth","/beliefs"],["Give","Support Gods work","/contact"]];
+const chapters=[["Identity","Rooted in Scripture, united in mission.","As Adventists we embrace Scripture as our foundation, Jesus as our Saviour, and the Sabbath as our weekly reminder of Gods creative and redemptive power.","/praying.jpg","/churches"],["Belief","A God whose love never fails.","Jesus is coming soon to restore our world to its original perfection. We await with joy the day when God will give us new hearts in a new earth.","/bible-study.jpg","/beliefs"],["Impact","Christs love compels us to serve.","Through churches, schools, health ministry and community service, we extend Christs healing touch to a world in need across Zimbabwe East.","/choir.jpg","/departments"]];
+export default function Home(){const [i,setI]=useState(0);useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),6000);return()=>clearInterval(t)},[]);
 return <main className="bg-white text-[#102a43]">
-<section className="relative overflow-hidden bg-[#06263f] text-white">
-{slides.map((s,n)=><img key={s[0]} src={s[0]} alt={s[1]} className="absolute inset-0 h-full w-full object-cover transition-opacity duration-1000" style={{opacity:n===i?1:0}}/>)}
-<div className="absolute inset-0 bg-gradient-to-t from-[#041c30] via-[#06263f]/55 to-[#0b4f7c]/20"/>
-<div className="relative mx-auto flex min-h-[640px] max-w-7xl flex-col justify-end px-5 pb-16 pt-40">
-<p className="font-extrabold tracking-[.25em] text-sky-200">ZIMBABWE EAST UNION CONFERENCE</p>
-<h1 className="mt-4 max-w-5xl text-5xl font-black leading-tight sm:text-7xl">Behold, I am making all things new.</h1>
-<p className="mt-5 max-w-3xl text-xl leading-relaxed text-sky-50">Revelation 21:5. Discover the Bible life-changing truths, finding freedom, healing and hope in Jesus.</p>
-<div className="mt-8 flex flex-wrap gap-4"><a href="/churches" className="rounded-full bg-white px-7 py-3.5 font-black text-[#0b4f7c]">Find a Church</a><a href="/prayer" className="rounded-full bg-[#0b6fae] px-7 py-3.5 font-black text-white">Request Prayer</a><a href="/beliefs" className="rounded-full border-2 border-white px-7 py-3.5 font-black">Bible Study</a></div>
-<div className="mt-10 flex gap-2">{slides.map((s,n)=><button key={s[0]} aria-label={s[1]} onClick={()=>setI(n)} className="h-2 rounded-full bg-white" style={{width:n===i?42:18,opacity:n===i?1:.45}}/>)}</div>
+<section className="relative overflow-hidden bg-[#041c30] text-white">
+{slides.map((s,n)=><img key={s[0]} src={s[0]} alt={s[1]} className="slowzoom absolute inset-0 h-full w-full object-cover transition-opacity duration-[1600ms]" style={{opacity:n===i?1:0}}/>)}
+<div className="absolute inset-0 bg-gradient-to-r from-[#041c30]/85 via-[#06263f]/45 to-transparent"/>
+<div className="relative mx-auto flex min-h-[720px] max-w-7xl flex-col justify-center px-5 py-28">
+<p className="font-extrabold tracking-[.3em] text-sky-200">ZIMBABWE EAST UNION CONFERENCE</p>
+<h1 className="mt-6 max-w-4xl text-6xl font-normal leading-[1.05] sm:text-8xl">Behold, I am making all things new.</h1>
+<p className="mt-6 max-w-2xl text-xl leading-relaxed text-sky-50">Revelation 21:5. No matter what this year has held, Jesus promises to make all things new.</p>
+<div className="mt-9 flex flex-wrap gap-4"><a href="/churches" className="rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">Find a Church</a><a href="/beliefs" className="rounded-full border-2 border-white px-8 py-4 font-black">Study the Bible</a></div>
+<div className="mt-14 flex gap-2">{slides.map((s,n)=><button key={s[0]} aria-label={s[1]} onClick={()=>setI(n)} className="h-1 rounded-full bg-white" style={{width:n===i?52:22,opacity:n===i?1:.4}}/>)}</div>
 </div></section>
-<section className="mx-auto grid max-w-7xl gap-6 px-5 py-16 lg:grid-cols-3">{cards.map(c=><a key={c[0]} href={c[2]} className="rounded-3xl border border-sky-100 bg-[#f2f8fc] p-8"><h2 className="text-4xl font-black text-[#0b4f7c]">{c[0]}</h2><p className="mt-4 text-lg leading-relaxed text-slate-600">{c[1]}</p><p className="mt-5 font-black text-[#0b6fae]">Explore</p></a>)}</section>
-<section className="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-16 lg:grid-cols-2"><img src="/church.jpg" alt="Adventist church" className="h-96 w-full rounded-3xl object-cover"/>
-<div><p className="font-extrabold tracking-widest text-[#0b6fae]">PRESIDENT WELCOME</p><h2 className="mt-3 text-5xl font-black leading-tight text-[#06263f]">A loving church family, open to you.</h2>
-<p className="mt-5 text-lg leading-loose text-slate-600">Welcome online, your gateway to our church family, community events and services. Consider one another in order to stir up love and good works, not forsaking the assembling of ourselves together. Hebrews 10:24</p>
-<a href="/events" className="mt-7 inline-block rounded-full bg-[#0b4f7c] px-7 py-3.5 font-black text-white">Upcoming Events</a></div></section>
-<section className="bg-[#eaf4fb] py-16"><div className="mx-auto max-w-7xl px-5"><h2 className="text-5xl font-black text-[#06263f]">Departments and Ministries</h2>
-<div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{depts.map(d=><a key={d} href="/departments" className="rounded-3xl bg-white p-7 text-xl font-black text-[#0b4f7c] shadow-sm">{d}</a>)}</div></div></section>
-</main>}
+<section className="border-b border-sky-100 bg-white"><div className="mx-auto grid max-w-7xl sm:grid-cols-2 lg:grid-cols-4">{actions.map(a=><a key={a[0]} href={a[2]} className="border-sky-100 px-7 py-8 hover:bg-[#f2f8fc] lg:border-l"><b className="text-2xl text-[#0b4f7c]">{a[0]}</b><p className="mt-2 text-slate-600">{a[1]}</p></a>)}</div></section>
+{chapters.map((c,n)=><section key={c[0]} className={n%2?"bg-[#f2f8fc]":"bg-white"}><div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-2">
+<img src={c[3]} alt={c[0]} className={"h-[480px] w-full rounded-[2rem] object-cover "+(n%2?"lg:order-2":"")}/>
+<div><p className="font-extrabold tracking-[.3em] text-[#0b6fae]">{c[0].toUpperCase()}</p><h2 className="mt-4 text-5xl font-normal leading-tight text-[#06263f] sm:text-6xl">{c[1]}</h2><p className="mt-6 max-w-xl text-lg leading-loose text-slate-600">{c[2]}</p><a href={c[4]} className="mt-8 inline-block rounded-full bg-[#0b4f7c] px-7 py-3.5 font-black text-white">Explore {c[0]}</a></div>
+</div></section>)}
+<section className="bg-[#06263f] px-5 py-20 text-center text-white"><p className="font-extrabold tracking-[.3em] text-sky-300">THE SABBATH</p><h2 className="mx-auto mt-4 max-w-4xl text-5xl font-normal leading-tight sm:text-6xl">Remember the Sabbath day, to keep it holy.</h2><p className="mt-5 text-lg text-sky-100">Exodus 20:8. From Friday sunset to Saturday sunset, we rest, worship and reconnect with our Creator.</p><a href="/churches" className="mt-8 inline-block rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">Worship With Us This Sabbath</a></section>
+<section className="mx-auto max-w-7xl px-5 py-24"><p className="font-extrabold tracking-[.3em] text-[#0b6fae]">MINISTRIES</p><h2 className="mt-4 text-5xl font-normal text-[#06263f] sm:text-6xl">Departments serving every age.</h2>
+<div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{["Sabbath School","Youth Ministries","Womens Ministries","Mens Ministries","Health Ministries","Education","Stewardship","Communication"].map(d=><a key={d} href="/departments" className="rounded-3xl border border-sky-100 bg-[#f2f8fc] p-8 hover:bg-[#eaf4fb]"><b className="text-2xl text-[#0b4f7c]">{d}</b><p className="mt-3 leading-relaxed text-slate-600">Resources, leaders and upcoming programmes.</p></a>)}</div></section>
+<section className="bg-[#f2f8fc]"><div className="mx-auto grid max-w-7xl gap-12 px-5 py-24 lg:grid-cols-2">
+<div><p className="font-extrabold tracking-[.3em] text-[#0b6fae]">EVENTS</p><h2 className="mt-4 text-5xl font-normal text-[#06263f]">Gather with us.</h2>{[["Camp Meeting","Annual spiritual gathering for the union family"],["Youth Congress","Young people on fire for mission"],["Health Expo","Free community health screening and counsel"]].map(e=><a key={e[0]} href="/events" className="mt-6 block rounded-3xl bg-white p-7"><b className="text-2xl text-[#0b4f7c]">{e[0]}</b><p className="mt-2 text-slate-600">{e[1]}</p></a>)}</div>
+<div><img src="/church.jpg" alt="Adventist church" className="h-80 w-full rounded-[2rem] object-cover"/><p className="mt-10 font-extrabold tracking-[.3em] text-[#0b6fae]">PRESIDENT WELCOME</p><h2 className="mt-4 text-5xl font-normal leading-tight text-[#06263f]">A loving church family, open to you.</h2><p className="mt-5 text-lg leading-loose text-slate-600">Not forsaking the assembling of ourselves together, but exhorting one another. Hebrews 10:25</p></div>
+</div></section></main>}
