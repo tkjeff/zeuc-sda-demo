@@ -5,4 +5,15 @@ input,textarea,select{background:white!important;color:black!important}
 .glass{background:white;border:1px solid #dbeafe;box-shadow:0 18px 45px rgba(11,79,124,.08)}
 @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .slowzoom{animation:slowzoom 9s ease-in-out infinite alternate}
-@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}
+@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}body{background:#041c30!important}
+header{background:#06263f!important;color:white!important}
+header a,header b{color:white!important} header small{color:#7dd3fc!important}
+main{background:#06263f!important;color:white!important}
+main .bg-white{background:#0a3557!important}
+main .bg-\[\#f2f8fc\]{background:#082f4f!important}
+main .text-\[\#06263f\],main .text-\[\#102a43\]{color:white!important}
+main .text-slate-600{color:#bfdbfe!important}
+main .border-sky-100{border-color:rgba(125,211,252,.25)!important}
+main img.motion-img{border:6px solid rgba(255,255,255,.9);outline:2px solid #0b6fae;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+main section:first-child{margin:28px;border-radius:2rem;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+main section:first-child img{border:none!important;outline:none}
