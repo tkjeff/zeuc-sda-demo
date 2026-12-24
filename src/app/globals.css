@@ -18,3 +18,10 @@ main img.motion-img{border:6px solid rgba(255,255,255,.9);outline:2px solid #0b6
 main section:first-child{margin:28px;border-radius:2rem;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 main section:first-child img{border:none!important;outline:none}main img.motion-img{border-radius:999px 999px 28px 28px!important} main section:first-child{border-radius:56px 12px 56px 12px!important} main a{border-radius:28px} main section{border-radius:0}
 input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px white inset;-webkit-text-fill-color:#000;caret-color:#000}
+
+/* READABILITY FIX */
+.text-slate-600{color:#16324a!important}
+.text-slate-500{color:#2c4a63!important}
+.bg-white\/84{background-color:rgba(255,255,255,.96)!important}
+.bg-white\/92,.bg-white\/88{background-color:#ffffff!important}
+p{line-height:1.75}

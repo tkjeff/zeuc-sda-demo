@@ -31,4 +31,16 @@ export default function Home(){return <main className="bg-white text-[#102a43]">
 <div className="relative mx-auto max-w-[1500px] px-6 py-24 text-center text-white"><h2 className="text-6xl font-normal">There is a Place for You Here</h2>
 <p className="mx-auto mt-5 max-w-2xl text-xl leading-relaxed text-sky-50">No matter where you are in your journey, you are welcome here. Come as you are, and experience the love of Jesus.</p>
 <div className="mt-9 flex flex-wrap justify-center gap-4"><a href="/churches" className="rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">Plan Your Visit</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Request Prayer</a></div></div></section>
-<section className="bg-white px-6 py-14 text-center"><p className="serif mx-auto max-w-4xl text-3xl italic leading-relaxed text-[#06263f]">For where two or three gather in my name, there am I with them.</p><p className="mt-4 font-extrabold tracking-widest text-[#0b6fae]">MATTHEW 18:20</p></section></main>}
+<section className="bg-white px-6 py-14 text-center"><p className="serif mx-auto max-w-4xl text-3xl italic leading-relaxed text-[#06263f]">For where two or three gather in my name, there am I with them.</p><p className="mt-4 font-extrabold tracking-widest text-[#0b6fae]">MATTHEW 18:20</p></section>{/* ONEVOICE27 HOME */}
+<section className="relative bg-[#041c30] px-6 py-20 text-white"><div className="mx-auto max-w-[1300px]">
+<p className="font-extrabold tracking-[.3em] text-sky-300">FEATURED MISSION</p>
+<img src="/onevoice27-logo.png" alt="OneVoice27 Mission for All" className="mt-5 w-[min(90vw,520px)] rounded-2xl bg-white p-4"/>
+<h2 className="mt-6 max-w-3xl text-5xl font-normal leading-tight">All Things New: Hope Starts Here</h2>
+<p className="mt-5 max-w-3xl text-xl leading-relaxed text-sky-100">In September 2027, 2,000 years after Jesus baptism, Adventists in every nation will proclaim Christ together with one voice. ZEUC joins Impact Zimbabwe 2027 with 6,852 preaching sites planned in our territory.</p>
+<div className="mt-10 grid gap-5 md:grid-cols-3">
+<img src="/onevoice27-zim.jpg" alt="OneVoice27 launch Zimbabwe" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
+<img src="/impact-zim.jpg" alt="Impact Zimbabwe 2027" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
+<img src="/event-pathfinder.jpg" alt="Zimbabwe Pathfinders in mission" className="h-72 w-full rounded-t-[6rem] rounded-b-3xl object-cover motion-img"/>
+</div>
+<div className="mt-8 flex flex-wrap gap-4"><a href="/events" className="rounded-full bg-white px-8 py-4 font-black text-[#0b4f7c]">OneVoice27 and Events</a><a href="/blog" className="rounded-full border-2 border-white px-8 py-4 font-black">Latest News</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Join 40 Days of Prayer</a></div>
+</div></section></main>}
