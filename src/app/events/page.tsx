@@ -1,7 +1,8 @@
+import CmsItems from "../cms-items";
 const events:any[]=[
-["Impact Zimbabwe 2027","Evangelism","/impact-zim.jpg","2027 - Zimbabwe wide","The Southern Africa-Indian Ocean Division flagship campaign comes to Zimbabwe. Over 35,000 attended the launch, with more than 12,000 preaching sites planned nationwide and 6,852 of them in ZEUC territory. Every church, school and ministry joins with a mission component."],
+["Impact Zimbabwe 2027","Evangelism","/impact-zim.jpg","2027 - Zimbabwe wide","The Southern Africa-Indian Ocean Division flagship campaign comes to Zimbabwe. Over 35,000 attended the launch, with more than 12,000 preaching sites planned nationwide and ZEUC of them in ZEUC territory. Every church, school and ministry joins with a mission component."],
 ["Annual Camp Meeting","Camp Meeting","/event-camp.jpg","August - Districts across ZEUC","A week under tents of preaching, Sabbath School, youth and childrens programmes, health talks, music and baptisms. Families camp together for spiritual renewal, the highlight of the Adventist year in Zimbabwe."],
-["Pathfinder Camporee","Youth","/event-pathfinder.jpg","April - Glen City, Harare","Over 2,300 Pathfinders gathered for the East Zimbabwe Conference Camporee, with drills, honours, skills, technology exhibits and 51 baptisms. Young people learn leadership, nature and service."],
+["Pathfinder Camporee","Youth","/event-pathfinder.jpg","April - Glen City, Harare","Over 2,300 Pathfinders gathered for the ZEUC district Camporee, with drills, honours, skills, technology exhibits and 51 baptisms. Young people learn leadership, nature and service."],
 ["ZEUC Youth Congress","Youth","/event-youth.jpg","Easter Weekend - Glen City Campsite","Youth from across ZEUC gather for preaching, workshops, sports, music and mission training, equipping a generation to stand for Christ in schools, campuses and workplaces."],
 ["Womens Congress","Women","/event-women.jpg","Annual - Conference venues","Thousands of women in purple and white gather for prayer, Bible study, health, family life and mission, returning home to serve churches and communities."],
 ["Mens Convention","Men","/sermon-congregation.jpg","Annual","Building men of faith and integrity: fatherhood, marriage, business, health and spiritual leadership in home and church."],
@@ -11,7 +12,7 @@ const events:any[]=[
 ["Public Campus Ministries Seminar","Students","/sermon-youth.jpg","Annual - Universities","Adventist students at public universities trained as peer educators and campus missionaries, integrating their studies with service and outreach."],
 ["Health Expo and Community Service","Health","/hero.jpg","Throughout the year","Free health screening, cooking demonstrations, lifestyle education and community clean-ups, opening doors to share Christs love practically."],
 ["Evangelistic Campaigns and Baptisms","Evangelism","/sermon-baptism.jpg","Throughout the year","Two to three week public preaching series in halls, tents and open grounds, ending with baptisms by immersion as new believers join the church family."]];
-export default function Events(){return <main className="relative text-[#06263f]">
+export default function Events(){return <main className="relative text-[#06263f]"><CmsItems kind="events"/>
 <div className="fixed inset-0 -z-10 overflow-hidden"><img src="/event-camp.jpg" alt="" className="h-full w-full scale-110 object-cover blur-[3px] motion-img"/><div className="absolute inset-0 bg-white/84"/><img src="/logo.webp" alt="" className="absolute left-1/2 top-1/2 w-[min(80vw,640px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.07] blur-[1px]"/></div>
 <section className="relative overflow-hidden"><img src="/onevoice27-zim.jpg" alt="OneVoice27 launch in Zimbabwe" className="absolute inset-0 h-full w-full object-cover motion-img"/><div className="absolute inset-0 bg-gradient-to-r from-[#041c30]/95 via-[#06263f]/80 to-transparent"/>
 <div className="relative mx-auto max-w-[1300px] px-6 py-28 text-white"><p className="font-extrabold tracking-[.3em] text-sky-300">FEATURED EVENT</p>
@@ -22,7 +23,7 @@ export default function Events(){return <main className="relative text-[#06263f]
 <section className="mx-auto max-w-[1300px] px-6 py-20"><div className="grid items-center gap-10 lg:grid-cols-2">
 <div className="rounded-3xl bg-white/92 p-9 shadow-sm backdrop-blur"><p className="font-extrabold tracking-widest text-[#0b6fae]">ONEVOICE27: MISSION FOR ALL</p>
 <h2 className="mt-3 text-5xl font-normal">The Largest Evangelistic Initiative of Our Generation</h2>
-<p className="mt-5 text-lg leading-loose text-slate-600">Voted at the General Conference Annual Council in October 2025 and launched worldwide on 5 September 2026, OneVoice27 unites media ministries, local churches and every member around one message, so interest raised online leads to Bible study and a church family. In Zimbabwe it connects with Impact Zimbabwe 2027 and thousands of preaching sites, including 6,852 in ZEUC.</p>
+<p className="mt-5 text-lg leading-loose text-slate-600">Voted at the General Conference Annual Council in October 2025 and launched worldwide on 5 September 2026, OneVoice27 unites media ministries, local churches and every member around one message, so interest raised online leads to Bible study and a church family. In Zimbabwe it connects with Impact Zimbabwe 2027 and thousands of preaching sites, including ZEUC in ZEUC.</p>
 <p className="mt-4 text-lg leading-loose text-slate-600">Preparation includes studying Daniel and Revelation, reading The Desire of Ages, sharing the 2027 Missionary Book, digital missionary training for youth, and small groups in every community.</p></div>
 <img src="/impact-zim.jpg" alt="Impact Zimbabwe 2027" className="h-[480px] w-full rounded-t-[10rem] rounded-b-3xl object-cover shadow-xl motion-img"/></div>
 
@@ -30,7 +31,7 @@ export default function Events(){return <main className="relative text-[#06263f]
 <div className="mt-8 flex flex-wrap gap-4"><a href="https://onevoice27.org" target="_blank" className="rounded-full bg-[#0b4f7c] px-8 py-4 font-black text-white">Visit OneVoice27.org</a><a href="/contact" className="rounded-full border-2 border-[#0b4f7c] px-8 py-4 font-black text-[#0b4f7c]">Join ZEUC Mission Team</a><a href="/prayer" className="rounded-full border-2 border-[#0b4f7c] px-8 py-4 font-black text-[#0b4f7c]">Join 40 Days of Prayer</a></div>
 </section>
 
-<section className="bg-[#f2f8fc]/85 py-16 backdrop-blur-sm"><div className="mx-auto max-w-[1300px] px-6">
+<section className="bg-[#f0f7fc]/85 py-16 backdrop-blur-sm"><div className="mx-auto max-w-[1300px] px-6">
 <p className="font-extrabold tracking-widest text-[#0b6fae]">ZEUC CALENDAR</p><h2 className="mt-2 text-5xl font-normal">Events Throughout the Year</h2>
 <p className="mt-3 text-lg text-slate-600">Typical ZEUC and conference events. Final dates and venues are confirmed by ZEUC and your local conference.</p>
 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{events.map((e:any)=><article key={e[0]} className="overflow-hidden rounded-3xl bg-white/92 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">

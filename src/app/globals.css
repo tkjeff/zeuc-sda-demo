@@ -1,5 +1,5 @@
 @import "tailwindcss";
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#102a43;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#041c30;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
 h1,h2,.serif{font-family:Georgia,"Times New Roman",serif}
 input,textarea,select{background:white!important;color:black!important}
 .glass{background:white;border:1px solid #dbeafe;box-shadow:0 18px 45px rgba(11,79,124,.08)}
@@ -7,11 +7,11 @@ input,textarea,select{background:white!important;color:black!important}
 .slowzoom{animation:slowzoom 9s ease-in-out infinite alternate}
 @keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}body{background:#041c30!important}
 header{background:#06263f!important;color:white!important}
-header a,header b{color:white!important} header small{color:#7dd3fc!important}
+header a,header b{color:white!important} header small{color:#4ade80!important}
 main{background:#06263f!important;color:white!important}
-main .bg-white{background:#0a3557!important}
-main .bg-\[\#f2f8fc\]{background:#082f4f!important}
-main .text-\[\#06263f\],main .text-\[\#102a43\]{color:white!important}
+main .bg-white{background:#0b3a5c!important}
+main .bg-\[\#f0f7fc\]{background:#166534!important}
+main .text-\[\#06263f\],main .text-\[\#041c30\]{color:white!important}
 main .text-slate-600{color:#bfdbfe!important}
 main .border-sky-100{border-color:rgba(125,211,252,.25)!important}
 main img.motion-img{border:6px solid rgba(255,255,255,.9);outline:2px solid #0b6fae;box-shadow:0 24px 60px rgba(0,0,0,.45)}
@@ -20,7 +20,7 @@ main section:first-child img{border:none!important;outline:none}main img.motion-
 input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px white inset;-webkit-text-fill-color:#000;caret-color:#000}
 
 /* READABILITY FIX */
-.text-slate-600{color:#16324a!important}
+.text-slate-600{color:#0b3a5c!important}
 .text-slate-500{color:#2c4a63!important}
 .bg-white\/84{background-color:rgba(255,255,255,.96)!important}
 .bg-white\/92,.bg-white\/88{background-color:#ffffff!important}
@@ -30,26 +30,26 @@ p{line-height:1.75}
 body{background:#041c30!important}
 main{background:linear-gradient(180deg,#06263f,#041c30)!important;color:#eaf6ff!important}
 /* White cards stay WHITE with deep navy readable text */
-main .bg-white{background:#ffffff!important;color:#021c2e!important;border:1px solid #d7e6f0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
-main .bg-white\/92,main .bg-white\/88,main .bg-white\/95,main .bg-white\/84{background:#ffffff!important;color:#021c2e!important;border:1px solid #d7e6f0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
-main .bg-\[\#f2f8fc\]{background:#eaf3f9!important;color:#021c2e!important}
-main .bg-\[\#f2f8fc\]\/85{background:#eaf3f9!important;color:#021c2e!important}
+main .bg-white{background:#ffffff!important;color:#041c30!important;border:1px solid #bbf7d0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-white\/92,main .bg-white\/88,main .bg-white\/95,main .bg-white\/84{background:#ffffff!important;color:#041c30!important;border:1px solid #bbf7d0;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-\[\#f0f7fc\]{background:#dcfce7!important;color:#041c30!important}
+main .bg-\[\#f0f7fc\]\/85{background:#dcfce7!important;color:#041c30!important}
 /* Text inside light cards: deep navy, high contrast */
-main .bg-white .text-\[\#06263f\],main .bg-white\/92 .text-\[\#06263f\],main .bg-white\/88 .text-\[\#06263f\],main .bg-\[\#f2f8fc\] .text-\[\#06263f\]{color:#021c2e!important}
-main .bg-white .text-slate-600,main .bg-white\/92 .text-slate-600,main .bg-white\/88 .text-slate-600,main .bg-\[\#f2f8fc\] .text-slate-600{color:#16324a!important}
-main .bg-white .text-\[\#0b6fae\],main .bg-white\/92 .text-\[\#0b6fae\],main .bg-\[\#f2f8fc\] .text-\[\#0b6fae\]{color:#04507f!important;font-weight:800}
-main .bg-white .text-\[\#0b4f7c\],main .bg-\[\#f2f8fc\] .text-\[\#0b4f7c\]{color:#032f4d!important}
-main .bg-white p,main .bg-white\/92 p,main .bg-\[\#f2f8fc\] p{color:#16324a}
-main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#021c2e!important}
+main .bg-white .text-\[\#06263f\],main .bg-white\/92 .text-\[\#06263f\],main .bg-white\/88 .text-\[\#06263f\],main .bg-\[\#f0f7fc\] .text-\[\#06263f\]{color:#041c30!important}
+main .bg-white .text-slate-600,main .bg-white\/92 .text-slate-600,main .bg-white\/88 .text-slate-600,main .bg-\[\#f0f7fc\] .text-slate-600{color:#0b3a5c!important}
+main .bg-white .text-\[\#0b6fae\],main .bg-white\/92 .text-\[\#0b6fae\],main .bg-\[\#f0f7fc\] .text-\[\#0b6fae\]{color:#0b4f7c!important;font-weight:800}
+main .bg-white .text-\[\#0b4f7c\],main .bg-\[\#f0f7fc\] .text-\[\#0b4f7c\]{color:#0b3a5c!important}
+main .bg-white p,main .bg-white\/92 p,main .bg-\[\#f0f7fc\] p{color:#0b3a5c}
+main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#041c30!important}
 /* Text directly on dark background: light, high contrast */
-main .text-slate-600{color:#cfe6f5!important}
-main .text-\[\#0b6fae\]{color:#7dd3fc!important;font-weight:800}
+main .text-slate-600{color:#bbf7d0!important}
+main .text-\[\#0b6fae\]{color:#4ade80!important;font-weight:800}
 main .text-\[\#06263f\]{color:#ffffff!important}
-main .text-\[\#0b4f7c\]{color:#bae6fd!important}
+main .text-\[\#0b4f7c\]{color:#86efac!important}
 main h1,main h2{color:#ffffff}
-main .bg-white h1,main .bg-white h2{color:#021c2e!important}
+main .bg-white h1,main .bg-white h2{color:#041c30!important}
 /* Login inputs: same light background, dark text, clear focus */
-main input,main textarea,main select{background:#f2f8fc!important;color:#021c2e!important;border:2px solid #cfe3f2}
+main input,main textarea,main select{background:#f0f7fc!important;color:#041c30!important;border:2px solid #cfe3f2}
 main input:focus,main textarea:focus{border-color:#0b6fae!important;background:#ffffff!important;outline:none}
 main input::placeholder{color:#4a6b84!important}
 /* Professional polish */
@@ -63,6 +63,17 @@ a,button{transition:all .25s ease}
 .bot-flicker:hover{animation:none;background:#047857}
 
 /* Hero + header readability */
-header small{color:#7dd3fc!important}
-main .bg-white\/80{background:#ffffff!important;color:#032f4d!important}
+header small{color:#4ade80!important}
+main .bg-white\/80{background:#ffffff!important;color:#0b3a5c!important}
 main section:first-child{margin:0!important}
+
+/* SOUTHERON WHITE GREEN THEME */
+body{background:#ffffff!important}
+header{background:#ffffff!important;color:#041c30!important;box-shadow:0 2px 18px rgba(21,128,61,.14)}
+header a,header b{color:#041c30!important} header small{color:#0b4f7c!important}
+main{background:linear-gradient(180deg,#ffffff,#f0f7fc)!important;color:#041c30!important}
+main h1:not(.text-white),main h2:not(.text-white),main h3:not(.text-white){color:#041c30!important}
+main .text-slate-600{color:#166534!important}
+main .text-\[\#0b6fae\]{color:#0b4f7c!important}
+main .bg-white{box-shadow:0 14px 36px rgba(21,128,61,.14)}
+footer{background:#041c30!important}

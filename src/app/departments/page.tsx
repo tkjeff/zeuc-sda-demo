@@ -1,3 +1,4 @@
+import CmsItems from "../cms-items";
 const cats:any[]=[
 ["Nurture and Discipleship","Growing believers of every age into mature followers of Jesus.",[
 ["Sabbath School","The heartbeat of Adventist Bible study every Saturday morning, with classes for children, youth and adults studying the quarterly lesson together.","Bible study classes, mission offerings, fellowship, outreach planning"],
@@ -20,18 +21,18 @@ const cats:any[]=[
 ["Ministerial Association","Supporting, training and mentoring pastors and their families for faithful, effective ministry.","Pastor training, ministerial spouses, evangelism coaching"],
 ["Public Campus Ministries","Supporting Adventist students at public universities and colleges to stand for faith and serve their campuses.","Student associations, peer educator training, campus outreach"],
 ["Possibility Ministries","Affirming the dignity and gifts of people with disabilities, the deaf, blind, orphans and vulnerable groups.","Accessibility, sign language ministry, support groups"]]]];
-export default function Ministries(){return <main className="relative text-[#06263f]">
+export default function Ministries(){return <main className="relative text-[#06263f]"><CmsItems kind="ministries"/>
 <div className="fixed inset-0 -z-10 overflow-hidden"><img src="/choir.jpg" alt="" className="h-full w-full scale-110 object-cover blur-[3px] motion-img"/><div className="absolute inset-0 bg-white/84"/><img src="/logo.webp" alt="" className="absolute left-1/2 top-1/2 w-[min(80vw,640px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.07] blur-[1px]"/></div>
 <section className="relative overflow-hidden"><img src="/hero.jpg" alt="Church family serving together" className="absolute inset-0 h-full w-full object-cover motion-img"/><div className="absolute inset-0 bg-gradient-to-r from-[#041c30]/95 via-[#06263f]/85 to-transparent"/>
 <div className="relative mx-auto max-w-[1300px] px-6 py-28 text-white"><p className="font-extrabold tracking-[.3em] text-sky-300">MINISTRIES AND DEPARTMENTS</p>
 <h1 className="mt-5 max-w-3xl text-6xl font-normal leading-tight">Every Member Involved, Every Gift in Service</h1>
-<p className="mt-6 max-w-2xl text-xl leading-relaxed text-sky-100">ZEUC ministries nurture believers, reach communities and support churches across East and North Zimbabwe Conferences.</p></div></section>
+<p className="mt-6 max-w-2xl text-xl leading-relaxed text-sky-100">ZEUC ministries nurture believers, reach communities and support churches across ZEUC community in Harare.</p></div></section>
 
 <section className="mx-auto max-w-4xl px-6 py-20 text-center"><h2 className="text-5xl font-normal">Ministry for Every Age and Calling</h2>
-<p className="mt-6 text-lg leading-loose text-slate-600">The ?entity-Seventh-day Adventist Church?canonical_name=Seventh-day Adventist Church? believes ministry is not only for pastors. Children, youth, women, men, families, students, professionals and retirees all have a place to serve. Our departments organise that service so the gospel reaches homes, schools, hospitals, campuses and whole communities.</p>
-<div className="mt-10 grid gap-5 sm:grid-cols-3">{[["2","Local Conferences: East and North Zimbabwe"],["18+","Departments and Ministries"],["All Ages","From Adventurers to Senior Adults"]].map(s=><div key={s[1]} className="rounded-3xl bg-white/92 p-7 shadow-sm backdrop-blur"><b className="text-4xl text-[#0b4f7c]">{s[0]}</b><p className="mt-2 font-bold text-slate-600">{s[1]}</p></div>)}</div></section>
+<p className="mt-6 text-lg leading-loose text-slate-600">The Seventh-day Adventist Church believes ministry is not only for pastors. Children, youth, women, men, families, students, professionals and retirees all have a place to serve. Our departments organise that service so the gospel reaches homes, schools, hospitals, campuses and whole communities.</p>
+<div className="mt-10 grid gap-5 sm:grid-cols-3">{[["2","Local Conferences: Zimbabwe East Union"],["18+","Departments and Ministries"],["All Ages","From Adventurers to Senior Adults"]].map(s=><div key={s[1]} className="rounded-3xl bg-white/92 p-7 shadow-sm backdrop-blur"><b className="text-4xl text-[#0b4f7c]">{s[0]}</b><p className="mt-2 font-bold text-slate-600">{s[1]}</p></div>)}</div></section>
 
-{cats.map((c:any,ci:number)=><section key={c[0]} className={ci%2?"bg-[#f2f8fc]/85 py-16 backdrop-blur-sm":"py-16"}><div className="mx-auto max-w-[1300px] px-6">
+{cats.map((c:any,ci:number)=><section key={c[0]} className={ci%2?"bg-[#f0f7fc]/85 py-16 backdrop-blur-sm":"py-16"}><div className="mx-auto max-w-[1300px] px-6">
 <p className="font-extrabold tracking-widest text-[#0b6fae]">MINISTRY AREA {ci+1} OF 3</p><h2 className="mt-2 text-5xl font-normal">{c[0]}</h2><p className="mt-3 text-xl text-slate-600">{c[1]}</p>
 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{c[2].map((m:any)=><article key={m[0]} className="rounded-3xl bg-white/92 p-8 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-lg">
 <h3 className="text-2xl text-[#0b4f7c]">{m[0]}</h3><p className="mt-3 leading-relaxed text-slate-600">{m[1]}</p>
